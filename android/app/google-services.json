@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "975644760043",
+    "project_id": "answer-sheet-ai",
+    "storage_bucket": "answer-sheet-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975644760043:android:a552621c589e129e98abae",
+        "android_client_info": {
+          "package_name": "com.example.answer_sheet_scanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1qIM2zvSh2l79OMDfoYhqehJqnJxj3uI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
